@@ -1,0 +1,13 @@
+{
+  "sha256": "3f4f6ae439163d95b100bda608327f853dde6edd821197fbcb8d09ee9bc84352",
+  "pages": {
+    "/reports/index.html": "3f4f6ae439163d95b100bda608327f853dde6edd821197fbcb8d09ee9bc84352",
+    "/reports/method-a.html": "cf3344543c9ee62e703c272c5c47a49d2601777506e3baa5d1869c00dfb7f9d9",
+    "/reports/method-h.html": "e08e54b9955ecfab25f64b4a6d74f43c4c906313f863da7b07f2ff983ef42f7e"
+  },
+  "status": "verified",
+  "bind": "127.0.0.1",
+  "served": 37,
+  "blocked": 16,
+  "redirect": true
+}

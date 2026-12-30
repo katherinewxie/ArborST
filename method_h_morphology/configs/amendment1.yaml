@@ -1,0 +1,29 @@
+# Amendment 1 to plan.yaml, made before any outer (test) prediction or score existed. It overrides the entries it names.
+date: 2026-12-23
+reason: >
+  The investigator asked for the best Method H and accepts a loss of up to 0.06 wall Dice against G. Labels and inputs showed that
+  29 % of the labelled wall lies in cells not called blood endothelial, and that 81 % of such cells had a score below 0.05.
+  Per transcript, the same margin separates them from other cells far better. Reviewed by gpt-6.3-astra.
+optimism: The score formula was chosen after looking at labels of all nine donors. reports/score_choice.tsv repeats the choice inside each fold's training donors.
+not_run: outline, small and combined on the original score were cancelled before they started. calls on the original score ran for fold 0 only and is not a candidate.
+
+calls:
+  graded_tau: 0.2                   # graded = min(1, n / min_counts) * sigmoid((margin / n) / graded_tau), same caps, same hard calls
+
+candidates:                         # score: which score fills channel 5. Everything else is as in plan.yaml
+  base: {}
+  graded: {score: graded}
+  graded_calls: {score: graded, logit_sd: 0.3, miss: 0.25, spurious: 0.0025}   # score noise never flips a call, only miss and spurious do
+  graded_outline: {score: graded, warp_um: 0.5, warp_scale_um: 8.0, shrink: 0.5}
+  graded_small: {score: graded, size_weights: [0.60, 0.25, 0.15]}
+  graded_combined: {score: graded, logit_sd: 0.3, miss: 0.25, spurious: 0.0025, warp_um: 0.5, warp_scale_um: 8.0, shrink: 0.5, size_weights: [0.60, 0.25, 0.15]}
+  graded_long: {score: graded, steps: 4000}
+selection:
+  order: [base, graded, graded_calls, graded_outline, graded_small, graded_combined, graded_long]
+  views: {options: [2, 8], rule: "after the configuration is chosen: 8 flips and rotations only if they beat 2 views by more than `tie` on the same validation sections, seed 11"}
+ablation_base: graded               # the three ablations use graded instead of base
+
+evaluation:
+  primary: {metric: wall_dice, target: -0.06, original_target: -0.03, contrast: "H selected minus G, base H reported alongside"}
+  budget: {base: 27, candidates: 54, ablations: 27, selected: 18, final: 3}
+diagnostic: The nuclear expansion check uses the selected model instead of base.

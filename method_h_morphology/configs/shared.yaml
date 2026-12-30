@@ -1,0 +1,53 @@
+# Fixed settings inherited by morphology H. Only blood targets are predicted.
+version: v1
+grid_um: 0.5
+seed: 5306
+paths:
+  akoya: /srv/disk00/xhx/lasot_external/steele_akoya
+  xenium: /srv/disk00/xhx/lasot_external/steele_xenium_morph
+  transcripts: data/raw/steele_transcripts
+  registration: data/derived/registration
+  cache: runs/cache/reference
+  out: outputs/method_h_morphology
+scans:
+  X0056853: X0056853_BCN_Scan1.er.qptiff
+  X0072771: MH_BCN_skin_X0072771_post-Xenium_Scan1.er.qptiff
+  X0072869: MH_BCN_skin_X0072869_post-Xenium_Scan1.er.qptiff
+proteins: [CD31, CD34, Collagen IV, SMA, Podoplanin, E-cadherin, Pan-Cytokeratin, CD45]
+excluded: {CE3-SKI-28-FO-1-S25-E1: "registration failed, DAPI NCC 0.17"}
+alignment:
+  match_um: 5.0
+  smooth_um: 80.0
+  folds: 5
+  tile_um: 200
+  min_nuclei: 12
+  full: {median: 1.0, p95: 2.5}
+  half: {median: 2.0}
+  shift_control_um: 10.0
+training:
+  labels: v1_reviewed
+  tile_px: 512
+  batch: 10
+  steps: 2000
+  warmup: 150
+  lr: 0.0015
+  weight_decay: 0.01
+  ema: 0.995
+  eval_every: 250
+  patience: 5                       # evaluations without a better inner-validation Dice
+  val_tiles: 96
+  seeds: [11, 22, 33]
+  class_weight: [1.0, 3.0, 2.0]
+  loss: {ce: 1.0, dice: 1.0, vessel: 1.0, cldice: 0.2, dist: 0.2, protein: 2.0}
+  sample: {vessel: 0.60, lymphatic: 0.08, lookalike: 0.12, tissue: 0.20}
+  augment: {scale: 0.12, thin: 0.5, gene_drop: 0.15, shift_um: 1.0, gain: 0.25, blur: 0.3}
+  rna_reference: 0.5                # section depth is rescaled to this many transcripts per pixel
+  threshold_grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+  stride_px: 384
+evaluation:
+  min_area_um2: 22                  # the labels' own fragment limit, applied to every method
+  iou: 0.5
+  surface_um: 2.0
+  found: 0.5                        # share of a labelled lumen, lymphatic or tier C vessel that must be covered
+  size_um: [15, 40]                 # outer equivalent diameter groups
+  method_a_gaps: [4, 2, 8]          # default first; ties keep the earlier one

@@ -1,0 +1,781 @@
+{
+  "file_navigation": [
+    "index.html",
+    "method-a.html#geometry",
+    "method-h.html",
+    "index.html#shapes",
+    "method-h.html#h-network",
+    "method-a.html",
+    "index.html#walls"
+  ],
+  "firefox": "Mozilla Firefox 162.0.1",
+  "pages": {
+    "index.html": {
+      "sha256": "3f4f6ae439163d95b100bda608327f853dde6edd821197fbcb8d09ee9bc84352",
+      "viewports": [
+        {
+          "details": 8,
+          "errors": [],
+          "interactions": {
+            "shapes": {
+              "cuts": 9,
+              "images": 72,
+              "masks": 48,
+              "profiles": 12,
+              "projections": 182,
+              "views": 48
+            },
+            "walls": {
+              "combinations": 416,
+              "fields": 26,
+              "imagePlanes": 728,
+              "plottedDonorScores": 180,
+              "resolutionsUm": [
+                0.5,
+                1,
+                2,
+                4
+              ],
+              "skinSections": 13
+            }
+          },
+          "navigation": [
+            "#top",
+            "#walls",
+            "#shapes",
+            "#performance",
+            "#methods",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "w-plot": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            1440,
+            960
+          ]
+        },
+        {
+          "details": 8,
+          "errors": [],
+          "interactions": {
+            "shapes": {
+              "cuts": 9,
+              "images": 72,
+              "masks": 48,
+              "profiles": 12,
+              "projections": 182,
+              "views": 48
+            },
+            "walls": {
+              "combinations": 416,
+              "fields": 26,
+              "imagePlanes": 728,
+              "plottedDonorScores": 180,
+              "resolutionsUm": [
+                0.5,
+                1,
+                2,
+                4
+              ],
+              "skinSections": 13
+            }
+          },
+          "navigation": [
+            "#top",
+            "#walls",
+            "#shapes",
+            "#performance",
+            "#methods",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "w-plot": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            390,
+            844
+          ]
+        },
+        {
+          "details": 8,
+          "errors": [],
+          "interactions": {
+            "shapes": {
+              "cuts": 9,
+              "images": 72,
+              "masks": 48,
+              "profiles": 12,
+              "projections": 182,
+              "views": 48
+            },
+            "walls": {
+              "combinations": 416,
+              "fields": 26,
+              "imagePlanes": 728,
+              "plottedDonorScores": 180,
+              "resolutionsUm": [
+                0.5,
+                1,
+                2,
+                4
+              ],
+              "skinSections": 13
+            }
+          },
+          "navigation": [
+            "#top",
+            "#walls",
+            "#shapes",
+            "#performance",
+            "#methods",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "w-plot": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            768,
+            1024
+          ]
+        }
+      ]
+    },
+    "method-a.html": {
+      "sha256": "cf3344543c9ee62e703c272c5c47a49d2601777506e3baa5d1869c00dfb7f9d9",
+      "viewports": [
+        {
+          "details": 6,
+          "errors": [],
+          "interactions": {
+            "method_a_page": {
+              "cutouts": 5,
+              "decisions": [
+                "accepted",
+                "cost_exceeded",
+                "distance",
+                "nuclear_obstruction",
+                "parallel_vessel_bridge"
+              ],
+              "gapStates": 15,
+              "imagePlanes": 20,
+              "inspectedPairs": 24,
+              "plottedDonorScores": 108,
+              "tissueViews": 10
+            }
+          },
+          "navigation": [
+            "#top",
+            "#geometry",
+            "#tissue",
+            "#evidence",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "ma-plot": 10
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            1440,
+            960
+          ]
+        },
+        {
+          "details": 6,
+          "errors": [],
+          "interactions": {
+            "method_a_page": {
+              "cutouts": 5,
+              "decisions": [
+                "accepted",
+                "cost_exceeded",
+                "distance",
+                "nuclear_obstruction",
+                "parallel_vessel_bridge"
+              ],
+              "gapStates": 15,
+              "imagePlanes": 20,
+              "inspectedPairs": 24,
+              "plottedDonorScores": 108,
+              "tissueViews": 10
+            }
+          },
+          "navigation": [
+            "#top",
+            "#geometry",
+            "#tissue",
+            "#evidence",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "ma-plot": 10
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            390,
+            844
+          ]
+        },
+        {
+          "details": 6,
+          "errors": [],
+          "interactions": {
+            "method_a_page": {
+              "cutouts": 5,
+              "decisions": [
+                "accepted",
+                "cost_exceeded",
+                "distance",
+                "nuclear_obstruction",
+                "parallel_vessel_bridge"
+              ],
+              "gapStates": 15,
+              "imagePlanes": 20,
+              "inspectedPairs": 24,
+              "plottedDonorScores": 108,
+              "tissueViews": 10
+            }
+          },
+          "navigation": [
+            "#top",
+            "#geometry",
+            "#tissue",
+            "#evidence",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "ma-plot": 10
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            768,
+            1024
+          ]
+        }
+      ]
+    },
+    "method-h.html": {
+      "sha256": "e08e54b9955ecfab25f64b4a6d74f43c4c906313f863da7b07f2ff983ef42f7e",
+      "viewports": [
+        {
+          "details": 5,
+          "errors": [],
+          "interactions": {
+            "method_h_page": {
+              "channels": 6,
+              "checkpoints": 27,
+              "curves": 108,
+              "fits": 27,
+              "overlays": 18,
+              "plots": 36,
+              "skipJoins": 4,
+              "stages": 12
+            }
+          },
+          "navigation": [
+            "#top",
+            "#h-network",
+            "#h-inputs",
+            "#h-masks",
+            "#h-training",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "mh-curves": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            1440,
+            960
+          ]
+        },
+        {
+          "details": 5,
+          "errors": [],
+          "interactions": {
+            "method_h_page": {
+              "channels": 6,
+              "checkpoints": 27,
+              "curves": 108,
+              "fits": 27,
+              "overlays": 18,
+              "plots": 36,
+              "skipJoins": 4,
+              "stages": 12
+            }
+          },
+          "navigation": [
+            "#top",
+            "#h-network",
+            "#h-inputs",
+            "#h-masks",
+            "#h-training",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "mh-curves": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            390,
+            844
+          ]
+        },
+        {
+          "details": 5,
+          "errors": [],
+          "interactions": {
+            "method_h_page": {
+              "channels": 6,
+              "checkpoints": 27,
+              "curves": 108,
+              "fits": 27,
+              "overlays": 18,
+              "plots": 36,
+              "skipJoins": 4,
+              "stages": 12
+            }
+          },
+          "navigation": [
+            "#top",
+            "#h-network",
+            "#h-inputs",
+            "#h-masks",
+            "#h-training",
+            "#sources"
+          ],
+          "pages": [
+            "index.html",
+            "method-a.html",
+            "method-h.html"
+          ],
+          "plots": {
+            "mh-curves": 3
+          },
+          "resourceRequests": 0,
+          "viewport": [
+            768,
+            1024
+          ]
+        }
+      ]
+    }
+  },
+  "retries": [],
+  "screenshots": {
+    "1440-cut-plane.png": {
+      "sha256": "e0ec3ed71bc41de4feb42938f7fafc93ca03ef18fbda38022bbde9135cd2bbb4",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-a-evidence.png": {
+      "sha256": "d896c3a5566f1ab15e59f05b195c5f00199beb3fd14b4bbe730616f4a7959863",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-a-geometry.png": {
+      "sha256": "00d24d0466eb6623d63366e0374b5b9d8306d8638a900a69852cbf60376203ec",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-a-tissue.png": {
+      "sha256": "bd290e9d41c2199e1c0d794829af1028aae9db9402a4a06db3f0cfbe52cb7195",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-a-top.png": {
+      "sha256": "278d4b22eb257a1bdeb6c1f1b27c5f76757c48850fde394908e0f2ff3c0685e8",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-h-h-inputs.png": {
+      "sha256": "b676181ef6b729bdb16e56651aa09c6337985eb41e58df501f9b333e1daa2704",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-h-h-network.png": {
+      "sha256": "2b355e070f3249bfe5b60d842660dc4344d42e6553aa2878021de1176d8012b9",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-h-h-training.png": {
+      "sha256": "9e2f4bcb324f204d3f4a58bab67cd9630050420c77e812657b2358786fcb877e",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-method-h-top.png": {
+      "sha256": "9c011de751fd006b702a536495add8403630b50330c18ce260fce7e3ca538a80",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-methods.png": {
+      "sha256": "ad6b095e8792ce52f1e9e4d021a1adedaa6279876074861fc00ea6bc6fef03d2",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-performance.png": {
+      "sha256": "c9a3ca30593ab1d49f9c416fdb4768a0579eea50d6eba8856b3c63804dd5584a",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-s-view.png": {
+      "sha256": "608fa1a661c8af6ce975bac4ee3e32b1a598b3421955f923f8ae84235627d346",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-shapes.png": {
+      "sha256": "de733868eec5d5a02dcfa32b4a60efa440b4818aafb35d7e44f674a1512f0d00",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-top.png": {
+      "sha256": "1582956b939389eb12f4ad1178faddd609fa7ad5a1c0e36fbcc9ec549444b217",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-w-panes.png": {
+      "sha256": "853c2cb566d8b8a8bc998ba36fe5c845dca352dba90f78a6f3450272db64734a",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-walls.png": {
+      "sha256": "91bba47e05c8d849f59712a1646e563591b34e09473b9eeb66dcc6ca9da16105",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "390-cut-plane.png": {
+      "sha256": "8d42acaf60ca4b4575703f8425f52dc501d433a70b0c64ec6915362da11dfbd6",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-a-evidence.png": {
+      "sha256": "4daf9a0786f5b3839bf00670f0e4e5d5b9d37fd9b3c973d2d05f8957ff89a552",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-a-geometry.png": {
+      "sha256": "192831c5bca4b0ca16fbf8a6c25550b56f20ff298e8b2fd380f2c94c7849d277",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-a-tissue.png": {
+      "sha256": "e1132aa15eba3f6feaff24a41b57207fc283d14c683bfd47127ab6db60c44a26",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-a-top.png": {
+      "sha256": "9775d2f6827be9ce41a7de1d9a8e61692a74cc0459d22cc44e756c981250b5d6",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-h-h-inputs.png": {
+      "sha256": "89d6317e0f4078fa1b73e6abac022bde18e5c67435f67709d19dd1dea0e2184a",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-h-h-network.png": {
+      "sha256": "68bb8cf8bb5ade7aa0d9a5c9bbf99d1d2ebf026ebad4b03ce2dd26fe7fac021d",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-h-h-training.png": {
+      "sha256": "9f718f8466bd44d4764ec0f161d21e4548d7bd8c40ecb809aae85b91927fdc0d",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-method-h-top.png": {
+      "sha256": "77225b12e63146b78530d96d8c4df3b36f81d3dbfe2d2b1de90b95734a991920",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-methods.png": {
+      "sha256": "ffb1cc0c35fcd7d46783a8cbfe6b0b6c9991d7c819a26f0f7eb56c585738d646",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-performance.png": {
+      "sha256": "1480d0586a79c6e8be886f6bfed4c905b1f5dbd5ff9ab769d61777656ee867f0",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-s-view.png": {
+      "sha256": "67f34d3dc693dffe3beb125dcd9db763aec655d4ffbb708b1876e074f986d058",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-shapes.png": {
+      "sha256": "5f93c0439e75bf73c011300f2ec32f8c7aaf7e8e28c92108c5591ab2849387d2",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-top.png": {
+      "sha256": "a8081d75e55958cbaa62fc72b48fa7442df4cb98c466d4a07b8efcdf770d8976",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-w-panes.png": {
+      "sha256": "029bcbed05bb58e4eacf7b853c889898754f8ebadfd86a59b2f3adc809dc168f",
+      "size": [
+        390,
+        844
+      ]
+    },
+    "390-walls.png": {
+      "sha256": "32dc735292f6321d640f95d63eefbfacd6de5f7261d51c3898312eed33be1da0",
+      "size": [
+        390,
+        844
+      ]
+    }
+  },
+  "sha256": "3f4f6ae439163d95b100bda608327f853dde6edd821197fbcb8d09ee9bc84352",
+  "viewports": [
+    {
+      "details": 8,
+      "errors": [],
+      "interactions": {
+        "shapes": {
+          "cuts": 9,
+          "images": 72,
+          "masks": 48,
+          "profiles": 12,
+          "projections": 182,
+          "views": 48
+        },
+        "walls": {
+          "combinations": 416,
+          "fields": 26,
+          "imagePlanes": 728,
+          "plottedDonorScores": 180,
+          "resolutionsUm": [
+            0.5,
+            1,
+            2,
+            4
+          ],
+          "skinSections": 13
+        }
+      },
+      "navigation": [
+        "#top",
+        "#walls",
+        "#shapes",
+        "#performance",
+        "#methods",
+        "#sources"
+      ],
+      "pages": [
+        "index.html",
+        "method-a.html",
+        "method-h.html"
+      ],
+      "plots": {
+        "w-plot": 3
+      },
+      "resourceRequests": 0,
+      "viewport": [
+        1440,
+        960
+      ]
+    },
+    {
+      "details": 8,
+      "errors": [],
+      "interactions": {
+        "shapes": {
+          "cuts": 9,
+          "images": 72,
+          "masks": 48,
+          "profiles": 12,
+          "projections": 182,
+          "views": 48
+        },
+        "walls": {
+          "combinations": 416,
+          "fields": 26,
+          "imagePlanes": 728,
+          "plottedDonorScores": 180,
+          "resolutionsUm": [
+            0.5,
+            1,
+            2,
+            4
+          ],
+          "skinSections": 13
+        }
+      },
+      "navigation": [
+        "#top",
+        "#walls",
+        "#shapes",
+        "#performance",
+        "#methods",
+        "#sources"
+      ],
+      "pages": [
+        "index.html",
+        "method-a.html",
+        "method-h.html"
+      ],
+      "plots": {
+        "w-plot": 3
+      },
+      "resourceRequests": 0,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "details": 8,
+      "errors": [],
+      "interactions": {
+        "shapes": {
+          "cuts": 9,
+          "images": 72,
+          "masks": 48,
+          "profiles": 12,
+          "projections": 182,
+          "views": 48
+        },
+        "walls": {
+          "combinations": 416,
+          "fields": 26,
+          "imagePlanes": 728,
+          "plottedDonorScores": 180,
+          "resolutionsUm": [
+            0.5,
+            1,
+            2,
+            4
+          ],
+          "skinSections": 13
+        }
+      },
+      "navigation": [
+        "#top",
+        "#walls",
+        "#shapes",
+        "#performance",
+        "#methods",
+        "#sources"
+      ],
+      "pages": [
+        "index.html",
+        "method-a.html",
+        "method-h.html"
+      ],
+      "plots": {
+        "w-plot": 3
+      },
+      "resourceRequests": 0,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  ]
+}

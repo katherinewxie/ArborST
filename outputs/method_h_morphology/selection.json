@@ -1,0 +1,98 @@
+{
+ "metric": "wall Dice, mean over the scored sections of the fold's inner validation donor",
+ "tie": 0.002,
+ "validation_wall_dice": {
+  "0": {
+   "base": 0.6911781489354667,
+   "graded": 0.7041271237927639,
+   "graded_calls": 0.6951658156278718,
+   "graded_outline": 0.695764573740095,
+   "graded_small": 0.7048996898638981,
+   "graded_combined": 0.6895419107079004,
+   "graded_long": 0.7075453349589993
+  },
+  "1": {
+   "base": 0.6839217679844052,
+   "graded": 0.7235945640649248,
+   "graded_calls": 0.7317311154476361,
+   "graded_outline": 0.7258525751009124,
+   "graded_small": 0.7161128950907363,
+   "graded_combined": 0.7330032070258075,
+   "graded_long": 0.7277202612510656
+  },
+  "2": {
+   "base": 0.6713397020685099,
+   "graded": 0.7146024035988412,
+   "graded_calls": 0.7157409772033057,
+   "graded_outline": 0.7160453307765582,
+   "graded_small": 0.7150770128412249,
+   "graded_combined": 0.7157958862904223,
+   "graded_long": 0.7217718503188246
+  },
+  "3": {
+   "base": 0.7488294029963686,
+   "graded": 0.7781772175392909,
+   "graded_calls": 0.7778452225186774,
+   "graded_outline": 0.7763214921758521,
+   "graded_small": 0.7735048327779297,
+   "graded_combined": 0.7761650505758955,
+   "graded_long": 0.7779356593138262
+  },
+  "4": {
+   "base": 0.697659821753897,
+   "graded": 0.7257745108765252,
+   "graded_calls": 0.7202941902813704,
+   "graded_outline": 0.7259254642186094,
+   "graded_small": 0.7209290908480176,
+   "graded_combined": 0.7239348793750081,
+   "graded_long": 0.734875625845752
+  },
+  "5": {
+   "base": 0.7536683085479315,
+   "graded": 0.7756924133496894,
+   "graded_calls": 0.7727867004794761,
+   "graded_outline": 0.7729344909056632,
+   "graded_small": 0.7756073479965242,
+   "graded_combined": 0.7729203474062153,
+   "graded_long": 0.7784934081371242
+  },
+  "6": {
+   "base": 0.7819707386247938,
+   "graded": 0.8111811266229627,
+   "graded_calls": 0.809835357254969,
+   "graded_outline": 0.8100245476867094,
+   "graded_small": 0.8121213234841512,
+   "graded_combined": 0.8060123115073516,
+   "graded_long": 0.8161331622871923
+  },
+  "7": {
+   "base": 0.7477840408957108,
+   "graded": 0.7610378374599374,
+   "graded_calls": 0.7605077598392763,
+   "graded_outline": 0.7564447194403662,
+   "graded_small": 0.7598692104082138,
+   "graded_combined": 0.7565461319028,
+   "graded_long": 0.7653100115950299
+  },
+  "8": {
+   "base": 0.7229533148652728,
+   "graded": 0.7363025221686238,
+   "graded_calls": 0.7344974520120601,
+   "graded_outline": 0.7326403317003609,
+   "graded_small": 0.740991529776612,
+   "graded_combined": 0.7271934532531065,
+   "graded_long": 0.7460928662667373
+  }
+ },
+ "selected": {
+  "0": "graded_long",
+  "1": "graded_calls",
+  "2": "graded_long",
+  "3": "graded",
+  "4": "graded_long",
+  "5": "graded_long",
+  "6": "graded_long",
+  "7": "graded_long",
+  "8": "graded_long"
+ }
+}

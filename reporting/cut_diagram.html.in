@@ -1,0 +1,43 @@
+<div>
+  <h4>Cut through the tube</h4>
+  <svg viewBox="0 0 380 250" role="img" aria-labelledby="s-tube-caption" xmlns="http://www.w3.org/2000/svg">
+    <title id="s-tube-caption">A single plane through the tube</title>
+    <defs>
+      <linearGradient id="s-shell" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="#b83732"/>
+        <stop offset=".22" stop-color="#f69781"/>
+        <stop offset=".44" stop-color="#ef6b55"/>
+        <stop offset=".88" stop-color="#bf3838"/>
+        <stop offset="1" stop-color="#942729"/>
+      </linearGradient>
+      <linearGradient id="s-lumen" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="#034764"/>
+        <stop offset="1" stop-color="#76c6dd"/>
+      </linearGradient>
+      <clipPath id="s-clip"><rect x="-2.8" y="-1.5" width="5.6" height="3"/></clipPath>
+    </defs>
+    <g transform="translate(190 117) rotate(-16) scale(46)">
+      <ellipse cx="-2.86" rx=".54" ry="1" fill="#cf4638" opacity=".48"/>
+      <path d="M-2.86 -1 H2.86 V1 H-2.86 A.54 1 0 0 1 -2.86 -1" fill="url(#s-shell)" opacity=".65"/>
+      <path d="M-2.86 -.64 H2.86 V.64 H-2.86 A.346 .64 0 0 1 -2.86 -.64" fill="#1888b2" opacity=".28"/>
+      <path d="M-2.86 -1 H2.86 M-2.86 1 H2.86" stroke="#983a38" stroke-width=".028"/>
+      <path d="M-3.55 0 H3.55" stroke="#4d2d37" stroke-dasharray=".12 .12" stroke-width=".026"/>
+      <g id="s-plane">
+        <rect x="-2.8" y="-1.5" width="5.6" height="3" fill="#8fe7df" fill-opacity=".58" stroke="#006e70" stroke-width=".042"/>
+        <g clip-path="url(#s-clip)" id="s-intersection"></g>
+      </g>
+      <ellipse cx="2.86" rx=".54" ry="1" stroke="#8e302b" stroke-width=".035" fill="#f77a6a"/>
+      <ellipse cx="2.86" rx=".346" ry=".64" fill="url(#s-lumen)" stroke="#ad352c" stroke-width=".03"/>
+    </g>
+  </svg>
+</div>
+<div>
+  <h4>View in the section plane</h4>
+  <svg viewBox="0 0 360 240" role="img" aria-labelledby="s-slice-caption" xmlns="http://www.w3.org/2000/svg">
+    <title id="s-slice-caption">Wall and lumen in the plane</title>
+    <g transform="translate(180 120) scale(60)">
+      <rect x="-2.8" y="-1.5" width="5.6" height="3" fill="#e8f7f4" stroke="#006e70" stroke-width=".024"/>
+      <g clip-path="url(#s-clip)" id="s-slice"></g>
+    </g>
+  </svg>
+</div>

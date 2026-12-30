@@ -1,0 +1,53 @@
+# Method H (morphology): experiment plan. Frozen by checksum before the first cross-validation fit.
+version: v1
+name: method_h_morphology
+seed: 5306
+grid_um: 0.5
+tile_px: 512
+channels: [blood_cells, blood_nuclei, cell_rims, nuclei, dapi, blood_score]
+
+calls:                              # upstream, RNA is allowed here only
+  source: rna_review.likelihood.Caller (method AR) with results/rna_review/profiles.npz
+  source_donors: [BK18, BK20, BK24, BK43, BK46, BK49, BK50, CE5, CE6]   # none is an evaluation donor
+  min_counts: 10                    # assigned transcripts with qv >= 20 on the classifier's genes
+  tau: 3.0                          # score = min(1, n / min_counts) * sigmoid(margin / tau), margin in natural log units
+  ineligible_cap: 0.5               # too few counts or a lymphatic veto: the score cannot pass 0.5
+  hard: 0.5                         # blood endothelial cell = score above 0.5, the same decision as AR
+
+training:                           # everything not listed here is read from method_g/configs/main.yaml
+  inherits: method_g/configs/main.yaml
+  seeds: [11, 22, 33]
+  removed: [gene_drop, thin, shift_um]     # augmentations that act on transcripts
+
+candidates:                         # one-seed screen, seed 11, all nine folds, identical steps and validation
+  base: {}
+  calls: {logit_sd: 1.0, miss: 0.25, spurious: 0.0025}   # per crop: miss ~ U(0, .25) of blood cells, spurious ~ U(0, .0025) of others
+  outline: {warp_um: 0.5, warp_scale_um: 8.0, shrink: 0.5}  # smooth shift of cell outlines, and a 0.5 um shrink in half the crops. Nuclei stay with DAPI
+  small: {size_weights: [0.60, 0.25, 0.15]}         # vessel draws below 15, 15-40 and above 40 um. Base uses equal thirds
+  combined: {logit_sd: 1.0, miss: 0.25, spurious: 0.0025, warp_um: 0.5, warp_scale_um: 8.0, shrink: 0.5, size_weights: [0.60, 0.25, 0.15]}
+selection:
+  seed: 11
+  metric: wall Dice, mean over the scored sections of the fold's inner validation donor
+  decoder: method_g.metrics.masks
+  threshold: 0.5
+  tie: 0.002                        # the first configuration in `order` within this distance of the best one is selected
+  order: [base, calls, outline, small, combined]
+  validation_tiles: identical for all candidates (Method G's own draw), also for `small`
+  early_stopping: method_g.train.fit
+  final_model: the configuration selected in most folds, ties by `order`, fixed schedule on all nine donors, no held-out score
+
+ablations:                          # channels set to zero in training and inference, seed 11, base settings
+  no_score: [5]
+  no_dapi: [4]
+  no_context: [2, 3]                # the score channel still shows the shape of uncertain cells
+diagnostic:
+  nuclear_expansion: held-out inference only. Cell outlines are replaced by 5 um expansion of nuclei, calls unchanged
+
+evaluation:
+  comparator: Method G held-out predictions (three seeds, frozen), same labels, sections, threshold rule and scorer
+  primary: {metric: wall_dice, target: -0.03, contrast: H selected minus G, base H reported alongside}
+  secondary: {metric: f1, target: -0.05}
+  threshold: chosen per fold by whole-vessel F1 on the inner validation donor, grid of method_g
+  unit: donor (sections averaged within donor, donors weighted equally), 95 % paired t interval, leave-one-donor-out range
+  touch: 0.10                       # share of a vessel that must overlap to count as a contact for fragmentation and merging
+  budget: {base: 27, candidates: 36, ablations: 27, selected: 18, final: 3}   # fits, at most

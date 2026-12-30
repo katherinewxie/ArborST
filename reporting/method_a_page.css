@@ -1,0 +1,109 @@
+/* Geometry windows use micrometers as SVG units. Keep edge marks legible on small displays. */
+.ma-controls, .ma-group, .ma-legend, .ma-legend span, .ma-controls label {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.55rem;
+}
+.ma-controls { margin:1.1rem 0 .9rem; justify-content:space-between; gap:.65rem 1.25rem }
+.ma-controls label, .ma-group { font-size:.88rem; font-weight:600; min-width:0 }
+.ma-controls select { font-weight:500; min-width:0 }
+.ma-group { gap:.25rem }
+.ma-group b { margin-right:.3rem }
+.ma-group button { padding:.38rem .78rem }
+.ma-group button[aria-pressed=true] { border-color:var(--teal); color:white; background:var(--teal) }
+.ma-panels, .ma-images { display:grid; gap:.75rem; grid-template-columns:repeat(3,minmax(0,1fr)) }
+.ma-panel { background:#fff; border:1px solid var(--line); border-radius:.6rem; overflow:hidden }
+.ma-panel h3, .ma-image h3 { font:650 1rem/1.3 system-ui,sans-serif; margin:0; padding:.8rem .85rem }
+.ma-panel h3 b {
+  display:inline-grid; place-content:center; height:1.5rem; width:1.5rem; border-radius:50%;
+  font-size:.85rem; margin-right:.5rem; background:var(--ink); color:white;
+}
+.ma-panel svg { display:block; width:100%; aspect-ratio:1.2; background:#eaf0ee }
+.ma-panel p { margin:.65rem .85rem .78rem; font-size:.88rem; line-height:1.45; font-variant-numeric:tabular-nums }
+.ma-nucleus, .ma-cell, .ma-axis, .ma-chord, .ma-track, .ma-cross, .ma-ruler {
+  vector-effect:non-scaling-stroke; stroke-linecap:round; stroke-linejoin:round;
+}
+.ma-nucleus { fill:#c9c7da; stroke:#9b99b9; stroke-width:1 }
+.ma-excluded { fill:#ced5d4 }
+.ma-cell { stroke:#03464c; stroke-width:1.35; fill:#087979 }
+.ma-panel svg text {
+  text-anchor:middle; dominant-baseline:central; font-family:system-ui,sans-serif;
+  fill:white; font-weight:750; paint-order:stroke; stroke:#03464c; stroke-width:.22px;
+}
+#ma-tests .ma-cell { fill:#95c8bf; stroke:#346d70 }
+.ma-axis { stroke:#143640; stroke-width:2.2; stroke-dasharray:4 3; fill:none }
+.ma-chord { stroke:#fff; stroke-width:3.4; fill:none }
+.ma-track { stroke:#974017; stroke-width:1.6; fill:none }
+.ma-track.ma-too-far { stroke:#5e6c71; stroke-width:2.1; stroke-dasharray:4 4 }
+.ma-cross { stroke:#9e2926; stroke-width:3; fill:none }
+.ma-strip { stroke:#f9b64c; stroke-opacity:.96; stroke-width:2.5; stroke-linecap:round; fill:none }
+.ma-strip.ma-reject { stroke:#d56e5e; stroke-opacity:.68 }
+.ma-unselected { opacity:.69 }
+.ma-sampled { fill:#087979 }
+.ma-added { fill:#e18324 }
+.ma-space { fill:#6cbeef }
+.ma-ruler { stroke:#152e39; stroke-width:2.75; fill:none }
+.ma-legend { font-size:.86rem; line-height:1.3; color:var(--muted); gap:.5rem 1.35rem; margin:.85rem 0 }
+.ma-legend span { flex-wrap:nowrap; gap:.4rem }
+.ma-legend i { display:inline-block; width:.85rem; height:.85rem; border-radius:.16rem; background:var(--ma) }
+.ma-legend b { color:#992625; font-size:1.35rem; line-height:.7 }
+.ma-legend span:last-child b { color:#5e6c71 }
+.ma-teal { --ma:#087979 }
+.ma-nuc { --ma:#c9c7da }
+.ma-gold { --ma:#e18324 }
+.ma-blue { --ma:#6cbeef }
+.ma-decision {
+  display:grid; align-items:center; grid-template-columns:max-content 1fr; gap:.85rem 2rem;
+  border-left:3px solid var(--teal); background:var(--soft); padding:.8rem 1.05rem; margin:1rem 0;
+}
+.ma-pick { display:grid; gap:.25rem }
+.ma-pick select { min-width:9.5rem; font-variant-numeric:tabular-nums }
+.ma-decision strong { font-size:1.05rem }
+.ma-decision p { margin:0; font-size:.93rem; font-variant-numeric:tabular-nums }
+.ma-formula { background:white; border:1px solid var(--line); padding:.8rem 1rem; font-family:var(--display); font-size:1.24rem }
+.ma-images { grid-template-columns:repeat(4,minmax(0,1fr)); gap:.32rem }
+.ma-image { background:var(--ink); overflow:hidden; border-radius:.48rem }
+.ma-image h3 { color:#fff; font-size:.93rem; padding:.65rem .72rem }
+.ma-frame { position:relative; aspect-ratio:1; overflow:hidden; background:#000 }
+.ma-frame img { display:block; width:100%; height:100%; transform-origin:top left }
+.ma-box { position:absolute; outline:1.5px solid #ffe76a; box-shadow:0 0 0 2.5px #101010aa }
+#ma-trace { position:absolute; inset:0; width:100%; height:100% }
+#ma-trace .ma-cell { fill:none; stroke:#6efff7; stroke-width:1.5 }
+.ma-bar { position:absolute; bottom:6%; left:6%; border-bottom:3px solid white; box-shadow:0 1px 2px black }
+.ma-red { --ma:#ff3c3c }
+.ma-sky { --ma:#00c8ff }
+.ma-grey { --ma:#464646 }
+.ma-line { --ma:#7f9ea1 }
+.ma-mean { --ma:#b54527 }
+.ma-chart { background:white; border:1px solid var(--line); padding:.7rem 1rem; border-radius:.6rem }
+.ma-chart .ma-controls, .ma-chart .ma-legend { margin:.25rem 0 }
+.ma-chart .ma-line, .ma-chart .ma-mean { width:1.25rem; height:3px }
+#ma-plot { width:100%; min-width:0; height:338px }
+#evidence table td { white-space:nowrap }
+@media(max-width:970px) {
+  .ma-panels { gap:.45rem }
+  .ma-panel h3 { font-size:.9rem; padding:.72rem .55rem }
+  .ma-panel h3 b { height:1.25rem; width:1.25rem; margin-right:.3rem }
+  .ma-panel p { margin:.65rem }
+  .ma-images { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .ma-legend { gap:.55rem .9rem }
+}
+@media(max-width:740px) {
+  .ma-panels { grid-template-columns:1fr; gap:.8rem }
+  .ma-panel svg { max-height:315px }
+  .ma-decision { grid-template-columns:1fr; gap:.55rem }
+  .ma-pick { display:flex; gap:.6rem; align-items:center }
+  .ma-pick select { min-width:0 }
+  .ma-panel h3 { font-size:1rem }
+  .ma-panel h3 b { width:1.5rem; height:1.5rem; margin-right:.5rem }
+  .ma-chart { padding:.7rem .55rem }
+  .ma-chart .ma-legend { font-size:.81rem }
+  .ma-group button { padding:.38rem .58rem }
+  .ma-image h3 { font-size:.84rem; padding:.55rem }
+  #ma-plot { height:290px }
+}
+@media(max-width:420px) {
+  .ma-controls label select { width:100% }
+  .ma-controls label { max-width:100% }
+  .ma-legend { font-size:.8rem; gap:.5rem .76rem }
+  .ma-group b { display:block }
+  #tissue .ma-controls { align-items:flex-start; flex-direction:column }
+}

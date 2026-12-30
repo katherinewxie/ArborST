@@ -1,0 +1,28 @@
+{
+ "sections": [
+  "BK21-SKI-27-FO-1-S13-C2",
+  "BK21-SKI-27-FO-1-S8-A3",
+  "BK21-SKI-27-FO1-S11-C1",
+  "BK22-SKI-27-FO-2-S7-A1",
+  "BK23-SKI-27-FO-1-S8-B1",
+  "BK23-SKI-27-FO-5-S9-A2",
+  "BK27-SKI-27-FO-1-S6-C1",
+  "BK27-SKI-27-FO-5-S9-D1",
+  "BK30-SKI-28-FO-1-S14-C2",
+  "BK30-SKI-28-FO-1-S6-B2",
+  "BK39-SKI-27-FO-1-S8-D2",
+  "BK51-SKI-27-FO-2-S4-S8-S6",
+  "BK51-SKI-27-FO-2-S9-B2",
+  "CE3-SKI-28-FO-1-S25-D1",
+  "CE3-SKI-28-FO-1-S28-D2",
+  "CE4-SKI-27-FO-1-S25-S29-S32"
+ ],
+ "donors": 9,
+ "largest_difference": 0.0,
+ "wall_dice": 0.7874914537885592,
+ "f1": 0.7132534182296096,
+ "published": {
+  "wall_dice": 0.7874914537885592,
+  "f1": 0.7132534182296097
+ }
+}
